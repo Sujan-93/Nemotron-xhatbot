@@ -1,0 +1,12 @@
+{
+  "name": "nemotron-chat",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "netlify dev",
+    "build": "echo 'No build step required for vanilla JS'"
+  },
+  "dependencies": {
+    "openai": "^4.56.0"
+  }
+}
